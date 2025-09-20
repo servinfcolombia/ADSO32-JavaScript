@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- Estructuras de control Compuesta If/else/if -->
+    <script>
+        /* Este ejercicios esta capturando 
+        Tres valores y calcual el promedio
+        Si el promedio es mayor o igual a 7 o es
+        mayor o igual a 4 es regular        
+        */
+
+        //asi generamos un comentario de una sola linea
+        let nota1, nota2, nota3;
+        nota1 = prompt('Ingrese 1ra. nota:');
+        nota2 = prompt('Ingrese 2da. nota:');
+        nota3 = prompt('Ingrese 3ra. nota:');
+        //Convertimos los 3 string en enteros
+        nota1 = parseInt(nota1);
+        nota2 = parseInt(nota2);
+        nota3 = parseInt(nota3);
+        let pro;
+        pro = (nota1 + nota2 + nota3) / 3;
+        if (pro >= 7) {
+            document.write('promocionado');
+        } else {
+            if (pro >= 4) {
+                document.write('regular');
+            } else {
+                document.write('reprobado');
+            }
+        }
+    </script>
+</body>
+</html>
